@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="skin.ker0n3.flix" version="2.0.55" name="Ker0n3 Media TV" provider-name="Ker0n3 Media">
+<addon id="skin.ker0n3.flix" version="2.0.56" name="Ker0n3 Media TV" provider-name="Ker0n3 Media">
 	<requires>
 		<!-- <import addon="xbmc.gui" version="5.16.0" allowed-versions="5.17.0"/> -->
 		<!-- el addon propio (catálogo, enlaces, base de vistos, cuentas): está en el mismo repositorio (Ker0n3 Media) y
 		     Kodi lo instala al actualizar la skin; la táctil hereda esta línea (tools/build_touch.py) -->
-		<import addon="plugin.video.ker0n3" version="0.6.6"/>
+		<import addon="plugin.video.ker0n3" version="0.6.7"/>
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<!-- <res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
@@ -30,15 +30,15 @@
 		<summary lang="en_GB">An intuitive TV skin, designed for the remote control.</summary>
 		<description lang="es_ES">Skin intuitiva para la TV: todo a mano con el mando, búsqueda rápida y navegación sencilla. Se actualiza sola desde el repositorio Ker0n3 Media.</description>
 		<description lang="en_GB">An intuitive TV skin: everything within reach of the remote, fast search and simple navigation. Updates itself from the Ker0n3 Media repository.</description>
-		<news>2.0.55: Si tienes más de 100 listas en Trakt, ahora salen todas (antes solo las 100 primeras).</news>
+		<news>2.0.56: NUEVO: Avisos como en la app: campana con el número de avisos nuevos y su panel con «Novedades» y «En espera» (la misma que en la app); «Avisarme» desde la ficha; Ajustes › Avisos. NUEVO: «Puntuar» en Trakt del 1 al 10 desde el menú de cualquier título, y opcional al terminar. Novedades, populares y mejor valoradas de 13 plataformas. Temporadas con nuevo diseño, fila «Saga» en las películas de una saga y números del Top 10 renovados. Marcas de las escenas en la barra y «Información › Compatibilidad». HDR mejor detectado y castellano más fiable (la bandera 🇪🇸 sola ya no basta).</news>
 	</extension>
 </addon>
-<addon id="skin.ker0n3.flix.touch" version="2.0.55" name="Ker0n3 Media Táctil" provider-name="Ker0n3 Media">
+<addon id="skin.ker0n3.flix.touch" version="2.0.56" name="Ker0n3 Media Táctil" provider-name="Ker0n3 Media">
 	<requires>
 		<!-- <import addon="xbmc.gui" version="5.16.0" allowed-versions="5.17.0"/> -->
 		<!-- el addon propio (catálogo, enlaces, base de vistos, cuentas): está en el mismo repositorio (Ker0n3 Media) y
 		     Kodi lo instala al actualizar la skin; la táctil hereda esta línea (tools/build_touch.py) -->
-		<import addon="plugin.video.ker0n3" version="0.6.6"/>
+		<import addon="plugin.video.ker0n3" version="0.6.7"/>
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
@@ -61,10 +61,10 @@
 		<summary lang="en_GB">An intuitive skin for phones and tablets, designed for touch.</summary>
 		<description lang="es_ES">Skin intuitiva para móvil y tablet: se maneja con el dedo, búsqueda rápida y navegación sencilla. Se actualiza sola desde el repositorio Ker0n3 Media.</description>
 		<description lang="en_GB">An intuitive skin for phones and tablets: touch friendly, fast search and simple navigation. Updates itself from the Ker0n3 Media repository.</description>
-		<news>2.0.55: Si tienes más de 100 listas en Trakt, ahora salen todas (antes solo las 100 primeras).</news>
+		<news>2.0.56: NUEVO: Avisos como en la app: campana con el número de avisos nuevos y su panel con «Novedades» y «En espera» (la misma que en la app); «Avisarme» desde la ficha; Ajustes › Avisos. NUEVO: «Puntuar» en Trakt del 1 al 10 desde el menú de cualquier título, y opcional al terminar. Novedades, populares y mejor valoradas de 13 plataformas. Temporadas con nuevo diseño, fila «Saga» en las películas de una saga y números del Top 10 renovados. Marcas de las escenas en la barra y «Información › Compatibilidad». HDR mejor detectado y castellano más fiable (la bandera 🇪🇸 sola ya no basta).</news>
 	</extension>
 </addon>
-<addon id="plugin.video.ker0n3" name="Ker0n3" version="0.6.6" provider-name="ker0n3">
+<addon id="plugin.video.ker0n3" name="Ker0n3" version="0.6.7" provider-name="ker0n3">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
