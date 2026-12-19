@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="skin.ker0n3.flix" version="2.0.58" name="Ker0n3 Media TV" provider-name="Ker0n3 Media">
+<addon id="skin.ker0n3.flix" version="2.0.59" name="Ker0n3 Media TV" provider-name="Ker0n3 Media">
 	<requires>
 		<!-- <import addon="xbmc.gui" version="5.16.0" allowed-versions="5.17.0"/> -->
 		<!-- el addon propio (catálogo, enlaces, base de vistos, cuentas): está en el mismo repositorio (Ker0n3 Media) y
 		     Kodi lo instala al actualizar la skin; la táctil hereda esta línea (tools/build_touch.py) -->
-		<import addon="plugin.video.ker0n3" version="0.6.9"/>
+		<import addon="plugin.video.ker0n3" version="0.6.10"/>
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<!-- <res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
@@ -30,15 +30,15 @@
 		<summary lang="en_GB">An intuitive TV skin, designed for the remote control.</summary>
 		<description lang="es_ES">Skin intuitiva para la TV: todo a mano con el mando, búsqueda rápida y navegación sencilla. Se actualiza sola desde el repositorio Ker0n3 Media.</description>
 		<description lang="en_GB">An intuitive TV skin: everything within reach of the remote, fast search and simple navigation. Updates itself from the Ker0n3 Media repository.</description>
-		<news>2.0.58: NUEVO: en «Explorar», filtro «Trakt»: «Sin ver» quita lo que ya has visto (las series a medias se quedan), «Vistos» y «En mi lista» enseñan tu historial o tu lista de Trakt con los demás filtros. Aviso importante sobre los servicios de terceros al abrir por primera vez y en Ajustes › Acerca de.</news>
+		<news>2.0.59: Cuentas, ordenada en Sincronización, Debrid y Addons, cada apartado con una explicación breve. Los addons de terceros (Torrentio, Peerflix, Linkañol y Meteor) se activan o desactivan en Ajustes › Cuentas › Addons; en las instalaciones nuevas vienen desactivados y el primer arranque pregunta cuáles quieres usar. Si ya usabas la skin, siguen activados.</news>
 	</extension>
 </addon>
-<addon id="skin.ker0n3.flix.touch" version="2.0.58" name="Ker0n3 Media Táctil" provider-name="Ker0n3 Media">
+<addon id="skin.ker0n3.flix.touch" version="2.0.59" name="Ker0n3 Media Táctil" provider-name="Ker0n3 Media">
 	<requires>
 		<!-- <import addon="xbmc.gui" version="5.16.0" allowed-versions="5.17.0"/> -->
 		<!-- el addon propio (catálogo, enlaces, base de vistos, cuentas): está en el mismo repositorio (Ker0n3 Media) y
 		     Kodi lo instala al actualizar la skin; la táctil hereda esta línea (tools/build_touch.py) -->
-		<import addon="plugin.video.ker0n3" version="0.6.9"/>
+		<import addon="plugin.video.ker0n3" version="0.6.10"/>
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
@@ -64,7 +64,7 @@
 		<news>2.0.57: NUEVO: «Explorar», para descubrir con filtros: tipo, género, temática (Navidad, basadas en hechos reales, viajes en el tiempo, superhéroes, anime…), plataforma, año, nota mínima y orden. Está junto a la barra de búsqueda y, con la búsqueda vacía, hay accesos directos por temática. Salen las carátulas al momento y la marca de idioma y calidad llega según se comprueba; con «Solo en castellano», van entrando las que lo tienen.</news>
 	</extension>
 </addon>
-<addon id="plugin.video.ker0n3" name="Ker0n3" version="0.6.9" provider-name="ker0n3">
+<addon id="plugin.video.ker0n3" name="Ker0n3" version="0.6.10" provider-name="ker0n3">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
