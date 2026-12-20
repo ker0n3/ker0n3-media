@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="skin.ker0n3.flix" version="2.0.61" name="Ker0n3 Media TV" provider-name="Ker0n3 Media">
+<addon id="skin.ker0n3.flix" version="2.0.62" name="Ker0n3 Media TV" provider-name="Ker0n3 Media">
 	<requires>
 		<!-- <import addon="xbmc.gui" version="5.16.0" allowed-versions="5.17.0"/> -->
 		<!-- el addon propio (catálogo, enlaces, base de vistos, cuentas): está en el mismo repositorio (Ker0n3 Media) y
 		     Kodi lo instala al actualizar la skin; la táctil hereda esta línea (tools/build_touch.py) -->
-		<import addon="plugin.video.ker0n3" version="0.6.12"/>
+		<import addon="plugin.video.ker0n3" version="0.6.13"/>
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<!-- <res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
@@ -30,15 +30,15 @@
 		<summary lang="en_GB">An intuitive TV skin, designed for the remote control.</summary>
 		<description lang="es_ES">Skin intuitiva para la TV: todo a mano con el mando, búsqueda rápida y navegación sencilla. Se actualiza sola desde el repositorio Ker0n3 Media.</description>
 		<description lang="en_GB">An intuitive TV skin: everything within reach of the remote, fast search and simple navigation. Updates itself from the Ker0n3 Media repository.</description>
-		<news>2.0.61: TorBox funciona como AllDebrid: solo salen las versiones que ya tiene listas (se acabó el falso «TorBox está preparando»), lee el audio antes de elegir, «Comprobar» dice hasta cuándo tienes premium y limpia de tu cuenta lo que añade. Linkañol ya funciona con TorBox, con las versiones que TorBox ya tiene guardadas. Arreglado: las películas que entran solas en «En espera» desde tus listas de Trakt ya no desaparecen al estrenarse en cines: siguen esperando, «en cines», hasta que salen en digital. Arreglado: en películas recién estrenadas en cines ya no se cuelan versiones falsas (como un «Dune: Parte tres» que en realidad era la dos). Arreglado: con alguna fuente caída (por ejemplo Torrentio), Kodi ya no acumula peticiones en segundo plano mientras ves algo, lo que podía dejarlo sin memoria en aparatos pequeños y cerrarlo a mitad de capítulo. Además, la posición se guarda cada minuto: si Kodi se cierra, retomas casi donde ibas. NUEVO: listas de TMDb. En «Añadir fila» → «Listas de TMDb…» pega la dirección de cualquier lista pública de TMDb y sale como una fila más. Y en Ajustes › Cuentas › Sincronización puedes vincular tu cuenta de TMDb para añadir tus listas (también las privadas), tus pendientes y tus favoritos.</news>
+		<news>2.0.62: Versiones extendidas: ya no se descartan por durar más que la película; si alguna no cuadra, sale al final de «Elegir versión» como «posible versión extendida» y se puede elegir a mano. Dejar de seguir una serie quita también sus avisos de capítulos. NUEVO: «Mostrar Explorar» en los ajustes, para ocultar Explorar si no lo usas.</news>
 	</extension>
 </addon>
-<addon id="skin.ker0n3.flix.touch" version="2.0.61" name="Ker0n3 Media Táctil" provider-name="Ker0n3 Media">
+<addon id="skin.ker0n3.flix.touch" version="2.0.62" name="Ker0n3 Media Táctil" provider-name="Ker0n3 Media">
 	<requires>
 		<!-- <import addon="xbmc.gui" version="5.16.0" allowed-versions="5.17.0"/> -->
 		<!-- el addon propio (catálogo, enlaces, base de vistos, cuentas): está en el mismo repositorio (Ker0n3 Media) y
 		     Kodi lo instala al actualizar la skin; la táctil hereda esta línea (tools/build_touch.py) -->
-		<import addon="plugin.video.ker0n3" version="0.6.12"/>
+		<import addon="plugin.video.ker0n3" version="0.6.13"/>
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
@@ -61,10 +61,10 @@
 		<summary lang="en_GB">An intuitive skin for phones and tablets, designed for touch.</summary>
 		<description lang="es_ES">Skin intuitiva para móvil y tablet: se maneja con el dedo, búsqueda rápida y navegación sencilla. Se actualiza sola desde el repositorio Ker0n3 Media.</description>
 		<description lang="en_GB">An intuitive skin for phones and tablets: touch friendly, fast search and simple navigation. Updates itself from the Ker0n3 Media repository.</description>
-		<news>2.0.61: TorBox funciona como AllDebrid: solo salen las versiones que ya tiene listas (se acabó el falso «TorBox está preparando»), lee el audio antes de elegir, «Comprobar» dice hasta cuándo tienes premium y limpia de tu cuenta lo que añade. Linkañol ya funciona con TorBox, con las versiones que TorBox ya tiene guardadas. Arreglado: las películas que entran solas en «En espera» desde tus listas de Trakt ya no desaparecen al estrenarse en cines: siguen esperando, «en cines», hasta que salen en digital. Arreglado: en películas recién estrenadas en cines ya no se cuelan versiones falsas (como un «Dune: Parte tres» que en realidad era la dos). Arreglado: con alguna fuente caída (por ejemplo Torrentio), Kodi ya no acumula peticiones en segundo plano mientras ves algo, lo que podía dejarlo sin memoria en aparatos pequeños y cerrarlo a mitad de capítulo. Además, la posición se guarda cada minuto: si Kodi se cierra, retomas casi donde ibas. NUEVO: listas de TMDb. En «Añadir fila» → «Listas de TMDb…» pega la dirección de cualquier lista pública de TMDb y sale como una fila más. Y en Ajustes › Cuentas › Sincronización puedes vincular tu cuenta de TMDb para añadir tus listas (también las privadas), tus pendientes y tus favoritos.</news>
+		<news>2.0.62: Versiones extendidas: ya no se descartan por durar más que la película; si alguna no cuadra, sale al final de «Elegir versión» como «posible versión extendida» y se puede elegir a mano. Dejar de seguir una serie quita también sus avisos de capítulos. NUEVO: «Mostrar Explorar» en los ajustes, para ocultar Explorar si no lo usas.</news>
 	</extension>
 </addon>
-<addon id="plugin.video.ker0n3" name="Ker0n3" version="0.6.12" provider-name="ker0n3">
+<addon id="plugin.video.ker0n3" name="Ker0n3" version="0.6.13" provider-name="ker0n3">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
