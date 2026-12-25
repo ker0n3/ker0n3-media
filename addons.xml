@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="skin.ker0n3.flix" version="2.0.65" name="Ker0n3 Media TV" provider-name="Ker0n3 Media">
+<addon id="skin.ker0n3.flix" version="2.0.66" name="Ker0n3 Media TV" provider-name="Ker0n3 Media">
 	<requires>
 		<!-- <import addon="xbmc.gui" version="5.16.0" allowed-versions="5.17.0"/> -->
 		<!-- el addon propio (catálogo, enlaces, base de vistos, cuentas): está en el mismo repositorio (Ker0n3 Media) y
@@ -30,7 +30,7 @@
 		<summary lang="en_GB">An intuitive TV skin, designed for the remote control.</summary>
 		<description lang="es_ES">Skin intuitiva para la TV: todo a mano con el mando, búsqueda rápida y navegación sencilla. Se actualiza sola desde el repositorio Ker0n3 Media.</description>
 		<description lang="en_GB">An intuitive TV skin: everything within reach of the remote, fast search and simple navigation. Updates itself from the Ker0n3 Media repository.</description>
-		<news>2.0.65: NUEVO: fila temática en el Inicio (ahora Especial Navidad; más adelante San Valentín y Halloween), que se mueve, se oculta o se quita desde el editor. Los capítulos de las series que sigues que salen antes de su fecha y ya tienen enlace aparecen como disponibles. «En espera» avisa el mismo día que una película pasa de cines a plataformas, y los estrenos se comprueban cada 2 horas.</news>
+		<news>2.0.66: NUEVO: otros addons de Kodi desde el menú de Ker0n3. En Ajustes › Personalizar menú e Inicio › «Añadir sección» puedes poner «Addons de Kodi», «Programas de Kodi» o un addon concreto con su propia entrada. Sus carpetas, películas y series se ven con el estilo de Ker0n3.</news>
 	</extension>
 </addon>
 <addon id="skin.ker0n3.flix.touch" version="2.0.65" name="Ker0n3 Media Táctil" provider-name="Ker0n3 Media">
