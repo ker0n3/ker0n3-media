@@ -64,7 +64,7 @@
 		<news>2.0.69: Ajustes ordenados en 8 apartados: Cuentas, Inicio y contenido, Apariencia, Reproducción, Imagen y audio, Subtítulos, Avisos y Sistema. «Configuración guiada», en Ajustes › Sistema: vincula lo que falte y responde unas pocas preguntas para dejarlo a tu gusto. En una instalación nueva sale sola, paso a paso. Arreglado un interruptor que podía verse con dos bolitas.</news>
 	</extension>
 </addon>
-<addon id="plugin.video.ker0n3" name="Ker0n3" version="0.6.18" provider-name="ker0n3">
+<addon id="plugin.video.ker0n3" name="Ker0n3" version="0.6.19" provider-name="ker0n3">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
