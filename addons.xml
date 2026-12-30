@@ -64,7 +64,7 @@
 		<news>2.0.70: Con Reborn, sus filas se ponen al día cada 15 minutos y el buscador mira primero lo recién añadido. «Últimas añadidas» de Películas enseña ahora las de Reborn. Si algo nuevo no te sale todavía, tienes «Actualizar ahora» en Ajustes › Inicio y contenido.</news>
 	</extension>
 </addon>
-<addon id="plugin.video.ker0n3" name="Ker0n3" version="0.6.20" provider-name="ker0n3">
+<addon id="plugin.video.ker0n3" name="Ker0n3" version="0.6.21" provider-name="ker0n3">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
