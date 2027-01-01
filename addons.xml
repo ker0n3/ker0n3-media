@@ -64,7 +64,7 @@
 		<news>2.0.71: La calidad se ordena ahora en dos listas: primero la resolución (4K, 1080p, 720p y resto) y después la imagen (Dolby Vision, HDR10+, HDR10 y sin HDR), que también cuenta en 1080p. Lo que ya tenías ordenado se convierte solo. El orden de calidades es de cada aparato y deja de sincronizarse con Google.</news>
 	</extension>
 </addon>
-<addon id="plugin.video.ker0n3" name="Ker0n3" version="0.6.22" provider-name="ker0n3">
+<addon id="plugin.video.ker0n3" name="Ker0n3" version="0.6.23" provider-name="ker0n3">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
